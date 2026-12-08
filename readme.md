@@ -22,4 +22,7 @@ docker compose up
 
 "-- This will turn off the containers --"
 docker compose down
+
+"-- You can change the matrices size --"
+go to N: "" under coordinator in docker-compose.yml
 ```
