@@ -17,8 +17,11 @@ docker swarm init --advertise-addr [INSERT ROUTABLE NETWORK ADDRESS HERE], such 
 "-- This  will build and Image --"
 docker compose build
 
-"-- This will start the containers --"
-docker compose up
+"-- this will use serial profile --"
+N={INSERT N SIZE HERE, NxN} docker compose --profile serial run --rm serial
+
+"-- This will start the parallel containers --"
+N={INSERT N SIZE HERE, NxN} docker compose up
 
 "-- This will turn off the containers --"
 docker compose down
